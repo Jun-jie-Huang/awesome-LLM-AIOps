@@ -190,6 +190,7 @@ This is a list of awesome academic researches and industrial materials about Lar
 
 - [AI Models Catalog](https://github.com/i-need-token/ai-models) - Structured catalog of 4,587+ AI models across 95 providers with pricing, context windows, and capabilities for AIOps model selection. Interactive catalog: https://i-need-token.github.io/ai-models/
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with LLM-powered infrastructure management, AI-driven incident response, and real-time cluster observability. CNCF Sandbox project.
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## Contribution
 
